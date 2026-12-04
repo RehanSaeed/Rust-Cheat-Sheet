@@ -1,3 +1,11 @@
+# Variables
+
+```rust
+let foo: i32 = 1;     // Immutable variable
+let mut foo: i32 = 1; // Mutable variable
+const foo: i32 = 1;   // Constant variable
+```
+
 # Scalar Types
 
 ## Boolean
@@ -30,6 +38,12 @@ let number: i32 = 1;
 
 ```rust
 let floating_point: f64 = 1.5;
+
+let floor: f64 = floating_point.floor();   // Round down
+let ceiling: f64 = floating_point.ceil();  // Round up
+let rounded: f64 = floating_point.round(); // Round up or down
+
+let cast_integer: f64 = 123 as f64;
 ```
 
 ## Characters
@@ -44,6 +58,9 @@ let character: char = 'A';
 
 ```rust
 let tuple = ('A', 1, 1.5);
+
+let character: char = tuple.0;
+let (character, integer, floating_point) = tuple;
 ```
 
 ## Arrays
@@ -51,6 +68,21 @@ let tuple = ('A', 1, 1.5);
 ```rust
 let array = [1, 2, 3];
 let array: [i32; 3] = [1, 2, 3];
+let array: [i32; 10] = [1; 10]; // Initialize all 10 numbers with 1
+
+let item = array[0];
+let length = array.len();
+```
+
+# Strings
+
+```rust
+let parsed_integer: i32 = "123".parse().unwrap();
+let string: String = parsed_integer.to_string();
+
+let uppercase_bool: bool = string.chars().all(char::is_uppercase);
+let lowercase_bool: bool = string.chars().all(char::is_lowercase);
+let lowercase: String = string.to_ascii_lowercase();
 ```
 
 # Custom Types
@@ -84,3 +116,22 @@ enum CoffeeType2 {
 
 let coffee_type: CoffeeType = CoffeeType::Hot;
 ```
+
+# Console
+
+```rust
+let integer: i32 = 1;
+println!("Integer {}", integer);
+```
+
+# For Loops
+
+```rust
+let array: [i32; 3] = [1, 2, 3];
+for i in array {
+    // 
+}
+```
+
+
+
