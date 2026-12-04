@@ -1,4 +1,6 @@
-# Variables
+# Rust Cheat Sheet
+
+## Variables
 
 ```rust
 let foo: i32 = 1;     // Immutable variable
@@ -6,15 +8,15 @@ let mut foo: i32 = 1; // Mutable variable
 const foo: i32 = 1;   // Constant variable
 ```
 
-# Scalar Types
+## Scalar Types
 
-## Boolean
+### Boolean
 
 ```rust
 let boolean: bool = true;
 ```
 
-## Integers
+### Integers
 
 | Length                                 | Signed  | Unsigned |
 | -------------------------------------- | ------- | -------- |
@@ -29,7 +31,7 @@ let boolean: bool = true;
 let number: i32 = 1;
 ```
 
-## Floating Point
+### Floating Point
 
 | Length | Type  | Precision |
 | ------ | ----- | --------- |
@@ -46,15 +48,15 @@ let rounded: f64 = floating_point.round(); // Round up or down
 let cast_integer: f64 = 123 as f64;
 ```
 
-## Characters
+### Characters
 
 ```rust
 let character: char = 'A';
 ```
 
-# Compound Types
+## Compound Types
 
-## Tuples
+### Tuples
 
 ```rust
 let tuple = ('A', 1, 1.5);
@@ -63,7 +65,7 @@ let character: char = tuple.0;
 let (character, integer, floating_point) = tuple;
 ```
 
-## Arrays
+### Arrays
 
 ```rust
 let array = [1, 2, 3];
@@ -74,7 +76,7 @@ let item = array[0];
 let length = array.len();
 ```
 
-# Strings
+## Strings
 
 ```rust
 let parsed_integer: i32 = "123".parse().unwrap();
@@ -85,9 +87,9 @@ let lowercase_bool: bool = string.chars().all(char::is_lowercase);
 let lowercase: String = string.to_ascii_lowercase();
 ```
 
-# Custom Types
+## Custom Types
 
-## Structs
+### Structs
 
 ```rust
 struct Coffee {
@@ -101,7 +103,7 @@ let coffee = Coffee {
 };
 ```
 
-## Enumerations
+### Enumerations
 
 ```rust
 enum CoffeeType {
@@ -117,14 +119,14 @@ enum CoffeeType2 {
 let coffee_type: CoffeeType = CoffeeType::Hot;
 ```
 
-# Console
+## Console
 
 ```rust
 let integer: i32 = 1;
 println!("Integer {}", integer);
 ```
 
-# For Loops
+## For Loops
 
 ```rust
 let array: [i32; 3] = [1, 2, 3];
